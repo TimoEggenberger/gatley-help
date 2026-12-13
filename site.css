@@ -1,0 +1,29 @@
+*{box-sizing:border-box}
+html{color-scheme:dark;background:#082820;color:#f8fff9;font:17px/1.6 system-ui,sans-serif}
+body{margin:0;background:radial-gradient(ellipse 28rem 24rem at 80% 8rem,#28604e,transparent),linear-gradient(#0d392f,#082820 37rem);min-height:100vh;overflow-wrap:anywhere;padding:1.5rem max(5%,(100% - 42rem)/2)}
+header,nav,.hero,.sources{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+header b{font-size:1.65rem;letter-spacing:-.055em}
+a{color:#ffdf68;text-underline-offset:4px}
+a:hover{color:white}
+details{position:relative;z-index:1}
+summary,nav a{cursor:pointer;list-style:none;font-size:.9rem;color:#e2f7ef}
+summary::-webkit-details-marker{display:none}
+details div{position:absolute;right:0;top:2.25rem;min-width:11.5rem;background:#103d31;border:1px solid #ffffff40;border-radius:1rem;box-shadow:0 1rem 3rem #001d17aa;padding:.4rem}
+details a{display:block;padding:.45rem .8rem;text-decoration:none}
+nav{margin-top:1.6rem;justify-content:flex-start;gap:.45rem;flex-wrap:wrap}
+nav a{border-radius:3rem;padding:.5rem .85rem;background:#ffffff0d;text-decoration:none}
+nav a[aria-current]{background:#d4f7e7;color:#0b3026;font-weight:680}
+.hero{margin:2rem 0 1rem}
+h1{font-size:clamp(2rem,6vw,3.55rem);line-height:1.12;margin:0;letter-spacing:-.045em;hyphens:auto;text-wrap:balance}
+img{width:22%;height:auto;filter:drop-shadow(0 12px 12px #00181060);transform:rotate(8deg)}
+.button{display:inline-block;background:#ffcf39;text-decoration:none;padding:.74rem 1.2rem;border-radius:2rem;font-weight:720;color:#062820}
+.button:hover{background:#ffe082;color:#062820}
+aside{margin:1.5rem 0 2rem}
+section{padding:1.45rem 0;border-top:1px solid #c1efde35}
+h2{margin:0;line-height:1.27;font-size:1.27rem;letter-spacing:-.015em}
+p{margin:.65rem 0 0;color:#d3e7df}
+time,footer,aside p{color:#b9d5ca;font-size:.9rem}
+time{display:block;margin-bottom:1.6rem}
+.sources{justify-content:flex-start;flex-wrap:wrap}
+footer{padding:1.6rem 0 2rem;margin-top:2rem;border-top:1px solid #c1efde35}
+@media(max-width:430px){.hero{gap:.35rem}nav a{font-size:.83rem}h1{font-size:1.85rem}html[lang=ru] h1{font-size:1.45rem}}
