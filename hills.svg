@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 740" preserveAspectRatio="none" fill="none">
+ <defs>
+  <linearGradient id="far" x2="0" y2="1">
+   <stop stop-color="#348571"/><stop offset="1" stop-color="#145646"/>
+  </linearGradient>
+  <linearGradient id="near" x2="0" y2="1">
+   <stop stop-color="#0d4539"/><stop offset="1" stop-color="#082a25"/>
+  </linearGradient>
+  <radialGradient id="glow">
+   <stop stop-color="#ffed8a" stop-opacity=".88"/><stop offset=".2" stop-color="#fcda5a" stop-opacity=".27"/><stop offset="1" stop-color="#fceb94" stop-opacity="0"/>
+  </radialGradient>
+  <g id="light"><circle r="20" fill="url(#glow)"/><circle r="3" fill="#fff5a9"/></g>
+ </defs>
+ <path fill="url(#far)" opacity=".54" d="M0 420C243 301 440 478 709 449S1060 295 1305 354Q1480 398 1600 272V740H0Z"/>
+ <path fill="#1d6755" d="M0 536C173 574 418 413 645 493S972 541 1220 443Q1430 356 1600 463V740H0Z"/>
+ <path fill="#135344" d="M0 470C188 455 270 633 512 600S932 438 1124 535S1430 548 1600 493V740H0Z"/>
+ <path fill="url(#near)" d="M0 630C272 539 431 735 665 663S945 540 1180 612S1453 673 1600 606V740H0Z"/>
+ <path fill="#082a25" d="M0 688C212 638 408 743 637 708S901 623 1082 668S1397 727 1600 669V740H0Z"/>
+ <g fill="#d1ffdc" opacity=".62">
+  <circle cx="165" cy="228" r="1.3"/><circle cx="622" cy="40" r="1.2"/><circle cx="718" cy="232" r="1.2"/>
+  <circle cx="878" cy="116" r="2.2"/><circle cx="1074" cy="117" r="1.6"/><circle cx="1287" cy="136" r="2.3"/>
+  <circle cx="1199" cy="68" r="1.2"/><circle cx="1550" cy="152" r="1.8"/><circle cx="820" cy="322" r="1.9"/>
+  <circle cx="87" cy="116" r="1.5"/><circle cx="418" cy="172" r="1.7"/><circle cx="624" cy="323" r="1.2"/>
+  <circle cx="840" cy="512" r="1.8"/><circle cx="1332" cy="413" r="2.2"/><circle cx="1040" cy="382" r="2"/>
+ </g>
+ <use href="#light" x="83" y="511"/><use href="#light" x="709" y="563"/>
+ <use href="#light" x="822" y="401"/><use href="#light" x="960" y="580"/>
+ <use href="#light" x="1421" y="353"/><use href="#light" x="1536" y="524"/>
+ <use href="#light" x="1387" y="614"/><use href="#light" x="475" y="678"/>
+</svg>
